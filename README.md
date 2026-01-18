@@ -17,9 +17,6 @@ The system is capable of performing inference in **real-time** using a webcam, m
 * **Libraries:** OpenCV, Ultralytics, NumPy
 * **Dataset Source:** Roboflow
 
-## 📸 Demo
-*(You can add a screenshot or a GIF of your system detecting money here)*
-
 ## 💻 How to Run
 1.  Clone the repository.
 2.  Install requirements: `pip install ultralytics opencv-python`
